@@ -1,12 +1,12 @@
 <?php
-require_once '../functions.php';
+require_once 'functions.php';
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && !empty($_POST['username'])) {
     $username = trim($_POST['username']);
     $player = findByUsername($username);
 
     if (!$player) {
-        // First-time player! Create their starting "Save Object"
+        // Create new account if not found
         $player = [
             "playerName" => $username,
             "score" => 0,
@@ -18,8 +18,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && !empty($_POST['username'])) {
         savePlayerData($player);
     }
 
-    // Store the player data in the session to "Log In"
     $_SESSION['player'] = $player;
-    header("Location: ../game.php"); // Send them to the game!
+    header("Location: game.php"); // Redirects to game.php in same folder
     exit();
 }

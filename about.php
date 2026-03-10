@@ -1,0 +1,4 @@
+Persistent Echoes is a simple turn based rpg where you fight your way through 10 floors of enemeies. The enemeies get harder as you go up the floors. You can buy upgrades to make yourself stronger. The game is won when you reach the top of the tower. Throughout youre journey you will find items that will give you buffs that are tied to yout account and make stronger, even if you die. When you die you will be sent all the way back to floor one.  You can also buy upgrades that will make you stronger and give you more coins, but if you die you will lose all of your upgrades and coins. There is a leaderboard function that shows what floor you got to, hiw many coins you had, and what temporary and permanat upgrdes you have / had.
+
+Created by Tommy Henderson.
+AI was used throghout this project to help with the code and to help with the design of the game.
