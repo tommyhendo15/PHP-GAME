@@ -15,3 +15,5 @@ include 'functions.php';?>
     <br>
     <a href="leaderboard.php" style="color: black; font-size: 0.8rem;">View Leaderboard</a>
 </div>
+
+qawsedrftgyhuji
